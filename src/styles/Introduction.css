@@ -1,0 +1,231 @@
+/* Button styles */
+.join_btn,
+.demo_btn {
+  background-color: #00bfa6;
+  padding: 14px 40px;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  cursor: pointer;
+  border-radius: 10px;
+  border: 2px dashed #00bfa6;
+  box-shadow: rgba(50, 50, 93, 0.25) 0 2px 5px -1px,
+    rgba(0, 0, 0, 0.3) 0 1px 3px -1px;
+  transition: 0.4s;
+  display: block;
+  margin-top: 20px;
+  margin-left: 80px;
+}
+
+.join_btn:hover,
+.demo_btn:hover {
+  background-color: #fff;
+  color: #00bfa6;
+  border: 2px dashed #00bfa6;
+}
+
+.join_btn:active,
+.demo_btn:active {
+  background-color: #87dbd0;
+}
+
+/* Introduction section */
+.introduction {
+  
+  text-align: start;
+  background-image: linear-gradient(
+      135deg,
+      rgba(179, 172, 172, 0.8) 0%,
+      rgba(44, 62, 80, 0.7) 100%
+    ),
+  url("../assets/images/Athlete-intro.png");
+  background-attachment: scroll;
+  background-repeat: no-repeat;
+  background-position: right;
+  background-blend-mode: saturation;
+  background-size: cover;
+  background-size: auto;
+  box-decoration-break: inherit;
+  padding: 40px 20px;
+  border-radius: 10px;
+  padding-top: 150px;
+  width: 100vw;
+  height: 100vh;
+  min-height: 600px;
+  box-sizing: border-box;
+  color: white;
+  font-family: "All Round Gothic", sans-serif;
+  
+}
+
+@media screen and (max-width:768px) {
+  .introduction {
+  
+    width:100%;
+    height: auto;
+    margin-left: 200px;
+    background-image: cover;
+    background-size: contain;
+    background-size: 100%;
+    background-position: top;
+    
+    
+}
+}
+@media screen and (min-width:px) {
+  .introduction {
+  
+    width:100%;
+    height: auto;
+    margin-left: 200px;
+    background-image: cover;
+    background-size: 100% ;
+    
+    
+}
+}
+
+.introduction h1 {
+  font-size: 3rem;
+  margin-bottom: 0.3em;
+  height: auto;
+  
+}
+@media (max-width: 600px) {
+  .introduction h1 {
+  
+    margin-bottom: 0.2em;
+  
+   
+  }
+}
+
+#slogan {
+  margin: 20px 20px  20px auto;
+  background-color: #c8fc2c;
+  display: inline-block;
+  padding: 0.3em 1em;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1.6rem;
+  color: #222;
+  margin-bottom: 20px;
+  margin-left:85px
+}
+@media screen and (max-width: 600px){
+  #slogan {
+   
+    
+}
+}
+#slogan mark {
+  background: none;
+  color: inherit;
+}
+
+
+/* Container for image + text */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 900px;
+  margin: 40px auto;
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 30px 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+  color: #222;
+  margin-top: 180px;
+}
+
+/* On wider screens, arrange horizontally */
+@media (min-width: 600px) {
+  .container {
+    flex-direction: row;
+    justify-content: center;
+
+  }
+}
+
+/* Image styling: vertical, neat, rounded edges */
+.left-image {
+  width: 300px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  margin-bottom: 20px;
+}
+
+/* On wider screens, margin on right instead of bottom */
+@media (min-width: 768px) {
+  .left-image {
+    margin-bottom: 0;
+    margin-right: 40px;
+  }
+}
+
+/* Text section */
+.right-text {
+  max-width: 500px;
+  text-align: center;
+  font-family: "All Round Gothic", sans-serif;
+}
+
+/* Left-align text on wider screens */
+@media (min-width: 768px) {
+  .right-text {
+    text-align: left;
+  }
+}
+
+/* Title styling */
+.title-intro {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 2rem;
+  
+  color: #222;
+
+  
+}
+
+/* Description paragraph */
+.description {
+  font-size: 1.5rem;
+  letter-spacing: 0.5px;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+/* Sub-description paragraph */
+.sub-description {
+  font-size: 1.3rem;
+  color: #555;
+  margin-top: 0;
+  line-height: 1.5;
+}
+
+#racket-image {
+  display: flex;
+  flex-direction: column; /* stack vertically by default */
+  align-items: center;
+  max-width: 900px;
+  margin: 40px auto;
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 30px 20px;
+}
+
+
+#intro-sentence {
+  margin-left: 85px;
+}
+
+.intro-buttons {
+  display: flex;
+  flex-direction: row;
+  gap: 0px;
+}
